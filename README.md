@@ -1,0 +1,2 @@
+# C-proje
+Stock depo
